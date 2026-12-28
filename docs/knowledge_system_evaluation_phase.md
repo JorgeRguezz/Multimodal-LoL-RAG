@@ -1,3 +1,6 @@
+> **Note.** This document describes an earlier, exploratory evaluation workspace (`knowledge_system_evaluation/`).
+> The evaluation reported in the paper is in `knowledge_system_evaluation_v2/` (see its README).
+
 # Knowledge System Evaluation Phase
 
 ## Purpose of the module
