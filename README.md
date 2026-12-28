@@ -358,7 +358,8 @@ The current production-oriented system is:
 
 Related but not part of the main online pipeline:
 
-- `knowledge_system_evaluation/` is an evaluation/reporting workspace built on top of inference
+- `knowledge_system_evaluation_v2/` contains the benchmark construction and evaluation code of the paper (see below)
+- `knowledge_system_evaluation/` is an earlier, exploratory evaluation workspace built on top of inference
 - `playground/` is experimental and intentionally out of scope for this README
 
 ## Key Paths
@@ -371,3 +372,16 @@ Related but not part of the main online pipeline:
 - `knowledge_inference/service.py`
 - `knowledge_api_server/main.py`
 - `knowledge_frontend/app/page.tsx`
+
+## Paper and Evaluation
+
+This repository accompanies the paper *From Gameplay to Knowledge Graph: Multimodal Retrieval-Augmented QA for
+League of Legends* (IEEE Access, under review). The evaluated configuration is the one in
+`knowledge_inference/config.py` (fixed fused-score weights 0.50 / 0.20 / 0.20, 14 evidence items, 10,000-token
+context budget) with the models listed in the paper (Whisper base, SAM3 with DINOv2, InternVL3-14B, GPT-OSS-20B,
+all-MiniLM-L6-v2).
+
+The benchmark construction and evaluation code is in `knowledge_system_evaluation_v2/`; its README maps each
+script to the corresponding section of the paper. The benchmark data, processed videos, knowledge-base caches and
+per-question outputs are not distributed with the repository.
+

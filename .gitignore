@@ -97,3 +97,7 @@ aether_manifest.json
 
 sam3
 
+
+# Evaluation data and outputs (not distributed)
+knowledge_system_evaluation_v2/evaluated_datasets/
+knowledge_system_evaluation_v2/revision_analyses/work/
